@@ -1,6 +1,6 @@
 cask "2brn" do
-  version "0.4.0"
-  sha256 "55b2c701f81a7f24d03d3653394eaf988f15af54236d79f0070556ad118e4c1a"
+  version "0.4.1"
+  sha256 "aefc0fa3af6f8557a1c8ca5603445291bd27af2b804c10914a91c36bdfe7c504"
 
   url "https://github.com/SasidharanGS/2brn/releases/download/v#{version}/2brn-#{version}-arm64.dmg"
   name "2brn"
